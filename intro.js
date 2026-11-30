@@ -1,14 +1,8 @@
 function playPortfolioIntro() {
   const intro = document.querySelector("#site-intro");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-  if (window.location.hash || reducedMotion.matches || typeof intro.showModal !== "function") return;
-
-  const seenKey = "kurt.portfolio.intro-seen";
-  try {
-    if (sessionStorage.getItem(seenKey)) return;
-  } catch {
-    // Storage can be disabled even when video playback is available.
-  }
+  const opensLandingPage = ["", "#home", "#top"].includes(window.location.hash);
+  if (!opensLandingPage || reducedMotion.matches || typeof intro.showModal !== "function") return;
 
   const video = intro.querySelector("video");
   const progress = intro.querySelector("progress");
@@ -44,12 +38,6 @@ function playPortfolioIntro() {
   });
 
   intro.showModal();
-  try {
-    sessionStorage.setItem(seenKey, "1");
-  } catch {
-    // The skip control and playback still work without storage.
-  }
-
   watchPlayback();
   video.muted = true;
   video.src = video.dataset.src;
