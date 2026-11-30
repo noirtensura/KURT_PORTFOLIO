@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A local task planner concept by Kurt Joshua.">
+  <meta name="theme-color" content="#eee7f6">
+  <title>Daymark — Kurt Joshua</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="projects.css">
+  <script src="projects.js" defer></script>
+</head>
+<body class="demo demo-daymark">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="demo-header">
+    <div class="container demo-header-inner">
+      <a class="demo-back" href="index.html#work"><span class="arrow arrow-left" aria-hidden="true"></span> Back to portfolio</a>
+      <span class="eyebrow demo-label">Concept project</span>
+    </div>
+  </header>
+
+  <main class="container daymark-layout" id="main" tabindex="-1">
+    <div class="daymark-intro">
+      <p class="daymark-brand"><span class="daymark-mark" aria-hidden="true">D</span> Daymark</p>
+      <h1>Make today<br> count.</h1>
+      <p>Plan your day in one list. Your tasks stay in this browser between visits.</p>
+    </div>
+
+    <section class="planner" id="planner" aria-labelledby="planner-title">
+      <div class="planner-heading">
+        <h2 id="planner-title">Today</h2>
+        <p id="task-progress-text" role="status">2 of 3 complete</p>
+      </div>
+      <progress id="task-progress" max="3" value="2" aria-label="Task completion"></progress>
+      <form class="task-form" id="task-form">
+        <label class="sr-only" for="task-title">New task</label>
+        <input id="task-title" name="task" placeholder="Add a task…" autocomplete="off" maxlength="120" required>
+        <button type="submit" class="button task-add">Add task</button>
+      </form>
+      <div class="task-filters" role="group" aria-label="Filter tasks">
+        <button type="button" data-task-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-task-filter="active" aria-pressed="false">Active</button>
+        <button type="button" data-task-filter="completed" aria-pressed="false">Done</button>
+      </div>
+      <ul id="task-list" class="task-list" role="list"></ul>
+      <p class="empty-state" id="task-empty" hidden></p>
+      <p class="storage-status" id="storage-status" role="status"></p>
+      <noscript><p>Enable JavaScript to use this interactive planner.</p></noscript>
+    </section>
+  </main>
+
+  <footer class="demo-footer">
+    <div class="container demo-footer-inner">
+      <p>Daymark by Kurt Joshua</p>
+      <a class="demo-back" href="index.html#work">Back to selected work <span class="arrow arrow-up-right" aria-hidden="true"></span></a>
+    </div>
+  </footer>
+
+  <template id="task-template">
+    <li class="task-item">
+      <label class="task-label">
+        <input class="task-check" type="checkbox">
+        <span class="task-text"></span>
+      </label>
+      <button class="task-remove" type="button"><span aria-hidden="true">×</span></button>
+    </li>
+  </template>
+</body>
+</html>

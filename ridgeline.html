@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An interactive trail finder concept by Kurt Joshua.">
+  <meta name="theme-color" content="#182821">
+  <title>Ridgeline — Kurt Joshua</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="projects.css">
+  <script src="projects.js" defer></script>
+</head>
+<body class="demo demo-ridge">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="demo-header">
+    <div class="container demo-header-inner">
+      <a class="demo-back" href="index.html#work"><span class="arrow arrow-left" aria-hidden="true"></span> Back to portfolio</a>
+      <span class="eyebrow demo-label">Concept project</span>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="ridge-hero" aria-labelledby="ridge-title">
+      <img src="assets/ridgeline.webp" alt="" width="1560" height="878" fetchpriority="high">
+      <div class="container ridge-hero-content">
+        <p class="ridge-brand"><span class="ridge-mark" aria-hidden="true"></span> Ridgeline</p>
+        <h1 id="ridge-title">Find your<br>next trail.</h1>
+        <p class="ridge-lead">Explore a sample trail guide and find a hike that suits your pace.</p>
+        <a class="button ridge-button" href="#trails">Browse trails <span class="arrow arrow-down" aria-hidden="true"></span></a>
+      </div>
+    </section>
+
+    <section class="container trail-section" id="trails" aria-labelledby="trails-title">
+      <h2 id="trails-title">Browse trails</h2>
+      <p class="trail-intro">The trails in this demo are fictional.</p>
+      <form class="trail-controls" id="trail-controls" role="search" aria-label="Filter trails">
+        <div class="demo-field">
+          <label for="trail-search">Search trails</label>
+          <input type="search" id="trail-search" placeholder="Try forest or ridge" autocomplete="off">
+        </div>
+        <div class="demo-field">
+          <label for="trail-difficulty">Difficulty</label>
+          <select id="trail-difficulty">
+            <option value="all">Any difficulty</option>
+            <option value="easy">Easy</option>
+            <option value="moderate">Moderate</option>
+            <option value="hard">Hard</option>
+          </select>
+        </div>
+      </form>
+      <p class="result-count" id="trail-count" role="status">6 trails found</p>
+      <div class="trail-grid">
+        <article class="trail-card" data-difficulty="easy">
+          <span class="trail-tag">Easy</span>
+          <h3>Fern Hollow Loop</h3>
+          <p>A quiet forest loop that follows a creek through a grove of ferns.</p>
+          <dl class="trail-stats">
+            <div><dt>Distance</dt><dd>2.4 km</dd></div>
+            <div><dt>Time</dt><dd>45 min</dd></div>
+          </dl>
+        </article>
+        <article class="trail-card" data-difficulty="moderate">
+          <span class="trail-tag">Moderate</span>
+          <h3>Juniper Ridge</h3>
+          <p>A steady climb to an open ridge with views across the valley.</p>
+          <dl class="trail-stats">
+            <div><dt>Distance</dt><dd>6.1 km</dd></div>
+            <div><dt>Time</dt><dd>2 hr</dd></div>
+          </dl>
+        </article>
+        <article class="trail-card" data-difficulty="hard">
+          <span class="trail-tag">Hard</span>
+          <h3>Cloudbreak Summit</h3>
+          <p>Rocky switchbacks lead to a narrow summit above the tree line.</p>
+          <dl class="trail-stats">
+            <div><dt>Distance</dt><dd>10.2 km</dd></div>
+            <div><dt>Time</dt><dd>4 hr 30 min</dd></div>
+          </dl>
+        </article>
+        <article class="trail-card" data-difficulty="easy">
+          <span class="trail-tag">Easy</span>
+          <h3>Mirror Pond</h3>
+          <p>A mostly level path around a small lake framed by tall pines.</p>
+          <dl class="trail-stats">
+            <div><dt>Distance</dt><dd>3.2 km</dd></div>
+            <div><dt>Time</dt><dd>1 hr</dd></div>
+          </dl>
+        </article>
+        <article class="trail-card" data-difficulty="moderate">
+          <span class="trail-tag">Moderate</span>
+          <h3>Amber Meadow</h3>
+          <p>A rolling route through wide grassland with a shaded forest stretch.</p>
+          <dl class="trail-stats">
+            <div><dt>Distance</dt><dd>7.4 km</dd></div>
+            <div><dt>Time</dt><dd>2 hr 30 min</dd></div>
+          </dl>
+        </article>
+        <article class="trail-card" data-difficulty="hard">
+          <span class="trail-tag">Hard</span>
+          <h3>Slate Pass</h3>
+          <p>A long ascent through loose stone to a saddle between two peaks.</p>
+          <dl class="trail-stats">
+            <div><dt>Distance</dt><dd>12.8 km</dd></div>
+            <div><dt>Time</dt><dd>5 hr</dd></div>
+          </dl>
+        </article>
+      </div>
+      <p class="empty-state" id="trail-empty" hidden>No trails match. Try another search or difficulty.</p>
+    </section>
+  </main>
+
+  <footer class="demo-footer">
+    <div class="container demo-footer-inner">
+      <p>Ridgeline by Kurt Joshua</p>
+      <a class="demo-back" href="index.html#work">Back to selected work <span class="arrow arrow-up-right" aria-hidden="true"></span></a>
+    </div>
+  </footer>
+</body>
+</html>
