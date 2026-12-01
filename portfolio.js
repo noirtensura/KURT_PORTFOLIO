@@ -38,7 +38,7 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
-window.matchMedia("(max-width: 45em)").addEventListener("change", () => closeMenu());
+window.matchMedia("(max-width: 50em)").addEventListener("change", () => closeMenu());
 
 let currentSection = sectionLinks[0];
 let sectionUpdateScheduled = false;

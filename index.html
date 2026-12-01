@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Kurt Joshua builds responsive websites and interactive web applications. Explore his services, skills, and project demos.">
+  <meta name="description" content="Kurt Joshua V. Villanueva is a frontend developer and designer building clean, accessible digital experiences. Explore his capstone and academic projects.">
   <meta name="theme-color" content="#080808">
-  <title>Kurt Joshua — Front-end web developer</title>
+  <title>Kurt Joshua V. Villanueva — Frontend Developer &amp; Designer</title>
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
@@ -22,7 +22,7 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="KJ, Kurt Joshua home">KJ</a>
+      <a class="brand" href="#top" aria-label="Kurt Joshua V. Villanueva, home">KJ</a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" hidden>
         <span class="sr-only">Toggle navigation</span>
         <span class="menu-icon" aria-hidden="true"></span>
@@ -33,6 +33,7 @@
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#work">Projects</a>
+        <a href="#highlights">Highlights</a>
       </nav>
       <a class="button nav-contact" href="#contact">Let’s talk <span class="arrow arrow-up-right" aria-hidden="true"></span></a>
     </div>
@@ -41,16 +42,15 @@
   <main id="main" tabindex="-1">
     <section class="container hero" id="home" aria-labelledby="hero-title">
       <div class="hero-content">
-        <p class="hero-name">I’m Kurt Joshua</p>
-        <h1 id="hero-title">Front-end<br>web developer</h1>
-        <p class="hero-description">I build responsive websites with thoughtful interfaces and clean, maintainable code.</p>
+        <h1 id="hero-title">Kurt Joshua<br>V. Villanueva</h1>
+        <p class="hero-description">I’m a frontend developer &amp; designer building clean, accessible digital experiences.</p>
         <div class="hero-actions">
           <a class="button button-light" href="#work">View projects <span class="arrow arrow-down" aria-hidden="true"></span></a>
           <a class="text-link" href="#about">About me <span class="arrow arrow-right" aria-hidden="true"></span></a>
         </div>
       </div>
-      <div class="hero-art">
-        <img src="assets/terminal.webp" alt="A vintage monitor displaying a code symbol" width="1320" height="1056" fetchpriority="high">
+      <div class="hero-portrait">
+        <img src="assets/kurt-joshua-headshot.webp" alt="Portrait of Kurt Joshua V. Villanueva" width="960" height="960" fetchpriority="high">
       </div>
     </section>
 
@@ -98,7 +98,7 @@
     <section class="container section about-section" id="about" aria-labelledby="about-title">
       <div class="section-heading">
         <h2 id="about-title">About me</h2>
-        <p>I’m Kurt Joshua, a web developer who enjoys turning ideas into websites that are easy to explore and use. I care about the details, from how a page reads on a phone to how it feels to navigate with a keyboard.</p>
+        <p>Hello! I enjoy creating things that live on the internet. My focus is on writing clean code and crafting intuitive user interfaces that solve real problems. When I’m not coding, you can find me exploring typography, contributing to open-source tools, or hiking local trails.</p>
       </div>
       <h3 id="approach-title">My approach</h3>
       <ol class="approach-grid" aria-labelledby="approach-title" role="list">
@@ -112,39 +112,104 @@
       <div class="section-heading">
         <h2 id="skills-title">Skills</h2>
       </div>
-      <div class="card-grid">
-        <article class="detail-card skill-card">
-          <h3>Front-end</h3>
-          <ul class="tags" role="list">
-            <li>HTML</li><li>CSS</li><li>JavaScript</li>
-          </ul>
-        </article>
-        <article class="detail-card skill-card">
-          <h3>Interface design</h3>
-          <ul class="tags" role="list">
-            <li>Page layout</li><li>Typography</li><li>Visual hierarchy</li>
-          </ul>
-        </article>
-        <article class="detail-card skill-card">
-          <h3>Web interactions</h3>
-          <ul class="tags" role="list">
-            <li>Search and filtering</li><li>Forms</li><li>Local storage</li>
-          </ul>
-        </article>
-        <article class="detail-card skill-card">
-          <h3>Accessibility</h3>
-          <ul class="tags" role="list">
-            <li>Semantic markup</li><li>Keyboard navigation</li><li>Responsive design</li>
-          </ul>
-        </article>
-      </div>
+      <ul class="card-grid skill-list" role="list">
+        <li class="detail-card">JavaScript</li>
+        <li class="detail-card">Figma</li>
+        <li class="detail-card">UI/UX Design</li>
+        <li class="detail-card">Git &amp; GitHub</li>
+      </ul>
     </section>
 
     <section class="container section work-section" id="work" aria-labelledby="work-title">
       <div class="section-heading">
         <h2 id="work-title">Selected projects</h2>
-        <p>Two interactive demos you can try in your browser</p>
       </div>
+      <div class="project-grid project-catalog">
+        <article class="project featured-project">
+          <div class="project-info">
+            <div class="project-title">
+              <img class="project-logo" src="assets/antourista-logo.png" alt="" width="96" height="96" loading="lazy">
+              <h3>Antourista</h3>
+            </div>
+            <p>An AI-driven web and Android tourism platform for Antique that brings verified destination information, personalized itinerary planning, group travel coordination, and consent-based geofenced visit tracking into one accessible experience.</p>
+            <ul class="tags" aria-label="Project categories" role="list">
+              <li>Capstone Project</li>
+              <li>AI</li>
+              <li>Sustainable Tourism</li>
+            </ul>
+          </div>
+          <div class="project-gallery">
+            <img src="assets/antourista-explore.webp" alt="Antourista Explore Antique interface" width="1200" height="833" loading="lazy">
+            <img src="assets/antourista-ai.webp" alt="Antourista AI assistant interface" width="896" height="560" loading="lazy">
+          </div>
+        </article>
+
+        <article class="project">
+          <img class="project-cover" src="assets/aics-cover.webp" alt="AICS project presentation cover" width="1280" height="720" loading="lazy">
+          <div class="project-info">
+            <h3>AICS Beneficiary Profiling and Guarantee Letter Management System</h3>
+            <p>A web-based system for the Municipality of Hamtic, Antique, designed to streamline beneficiary profiling, guarantee letter generation, application tracking, and reporting through centralized records and secure authentication.</p>
+            <ul class="tags" aria-label="Project categories" role="list">
+              <li>Academic Project</li>
+              <li>Web Development</li>
+              <li>Government Services</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project">
+          <img class="project-cover project-photo" src="assets/shopez-presentation.webp" alt="ShopEZ team presenting the website" width="1280" height="960" loading="lazy">
+          <div class="project-info">
+            <h3>ShopEZ</h3>
+            <p>An online shopping website project with a customer-facing landing page introducing the shopping experience through a clear and approachable interface.</p>
+            <ul class="tags" aria-label="Project categories" role="list">
+              <li>Academic Project</li>
+              <li>E-commerce</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project project-proposal">
+          <img class="project-cover project-document" src="assets/viropox-proposal.webp" alt="ViroPox project proposal cover" width="1224" height="552" loading="lazy">
+          <div class="project-info">
+            <h3>ViroPox</h3>
+            <p>A proposed web and mobile consultation platform designed to support early recognition of mpox symptoms through symptom tracking, remote consultations, outbreak alerts, and educational resources.</p>
+            <ul class="tags" aria-label="Project categories" role="list">
+              <li>Project Proposal</li>
+              <li>Health Technology</li>
+              <li>Web &amp; Mobile</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project project-proposal">
+          <img class="project-cover" src="assets/greenbrew-cover.webp" alt="GreenBrew project proposal cover" width="1280" height="720" loading="lazy">
+          <div class="project-info">
+            <h3>GreenBrew</h3>
+            <p>A proposed mobile ingredient inventory and waste mitigation system for local tea shops, featuring expiration alerts, real-time inventory synchronization, and spoilage reports to help reduce waste.</p>
+            <ul class="tags" aria-label="Project categories" role="list">
+              <li>Project Proposal</li>
+              <li>Mobile Application</li>
+              <li>Sustainability</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project project-proposal">
+          <img class="project-cover" src="assets/farmers-market-cover.webp" alt="Farmer’s Market Hub pre-oral defense presentation cover" width="1280" height="720" loading="lazy">
+          <div class="project-info">
+            <h3>Farmer’s Market Hub</h3>
+            <p>A proposed mobile marketplace connecting verified local farmers directly with consumers and institutional buyers, promoting fair pricing, food authenticity, and organized order and pickup coordination.</p>
+            <ul class="tags" aria-label="Project categories" role="list">
+              <li>Project Proposal</li>
+              <li>Mobile Application</li>
+              <li>Agriculture</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="project-subheading">Interactive demos</h3>
       <div class="project-grid">
         <article class="project">
           <div class="project-art project-art-ridge" aria-hidden="true">
@@ -156,7 +221,7 @@
           </div>
           <div class="project-info">
             <div class="project-title">
-              <h3>Ridgeline</h3>
+              <h4>Ridgeline</h4>
               <a class="project-link" href="ridgeline.html">
                 Try demo<span class="sr-only"> for Ridgeline</span> <span class="arrow arrow-up-right" aria-hidden="true"></span>
               </a>
@@ -185,7 +250,7 @@
           </div>
           <div class="project-info">
             <div class="project-title">
-              <h3>Daymark</h3>
+              <h4>Daymark</h4>
               <a class="project-link" href="daymark.html">
                 Try demo<span class="sr-only"> for Daymark</span> <span class="arrow arrow-up-right" aria-hidden="true"></span>
               </a>
@@ -195,6 +260,28 @@
               <li>JavaScript</li>
               <li>Local storage</li>
             </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="container section" id="highlights" aria-labelledby="highlights-title">
+      <div class="section-heading">
+        <h2 id="highlights-title">Project highlights</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project">
+          <img class="project-cover project-photo" src="assets/capstone-defense.webp" alt="Capstone defense team photo" width="1280" height="960" loading="lazy">
+          <div class="project-info">
+            <h3>Capstone Defense</h3>
+            <p>A team milestone celebrating a successfully defended capstone project.</p>
+          </div>
+        </article>
+        <article class="project">
+          <img class="project-cover project-photo" src="assets/team-recognition.webp" alt="Academic presentation team holding certificates" width="1280" height="720" loading="lazy">
+          <div class="project-info">
+            <h3>Presentation &amp; Recognition</h3>
+            <p>A team presentation milestone recognizing participation and project achievements.</p>
           </div>
         </article>
       </div>
@@ -214,7 +301,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© 2026 Kurt Joshua</p>
+      <p>© 2026 Kurt Joshua V. Villanueva</p>
       <a class="text-link" href="#top">Back to top <span class="arrow arrow-up" aria-hidden="true"></span></a>
     </div>
   </footer>

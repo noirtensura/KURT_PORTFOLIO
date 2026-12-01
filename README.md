@@ -1,6 +1,6 @@
 # Kurt Joshua Portfolio
 
-A static portfolio with a video intro and two interactive project demos, Ridgeline and Daymark.
+A static portfolio for Kurt Joshua V. Villanueva with a video intro, capstone and academic project profiles, presentation highlights, and two interactive demos, Ridgeline and Daymark.
 
 ## Deploy on Vercel
 
