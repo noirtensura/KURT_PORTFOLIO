@@ -781,64 +781,6 @@ html:has(.site-intro[open]) { overflow: hidden; }
   font-size: 0.875rem;
 }
 
-.contact-dialog {
-  width: min(32rem, calc(100% - 2rem));
-  max-height: calc(100% - 2rem);
-  padding: clamp(1.25rem, 4vw, 2rem);
-  border: 1px solid #454545;
-  border-radius: var(--radius);
-  background: var(--surface);
-  color: var(--text);
-}
-
-.contact-dialog::backdrop { background: #000b; }
-
-.contact-dialog h2 {
-  padding-right: 2.5rem;
-  font-size: clamp(1.8rem, 5.5vw, 2.6rem);
-  font-weight: 600;
-  line-height: 1.1;
-  letter-spacing: -0.045em;
-}
-
-.contact-dialog > p { margin: 0.5rem 0 1.25rem; color: var(--muted); }
-
-.close-dialog {
-  position: absolute;
-  top: 0.75rem;
-  right: 0.75rem;
-  display: grid;
-  place-items: center;
-  width: 2.75rem;
-  height: 2.75rem;
-  padding: 0;
-  border: 1px solid #4a4a4a;
-  border-radius: 8px;
-  background: var(--surface-raised);
-  color: var(--text);
-  font-size: 1.5rem;
-  line-height: 1;
-}
-
-.close-dialog:hover { background: #303030; }
-.contact-dialog form { display: grid; gap: 0.5rem; }
-.contact-dialog label { font-size: 0.9375rem; font-weight: 600; }
-
-.contact-dialog input, .contact-dialog textarea {
-  width: 100%;
-  min-width: 0;
-  padding: 0.625rem 0.75rem;
-  border: 1px solid #696969;
-  border-radius: 8px;
-  background: var(--background);
-  color: var(--text);
-}
-
-.contact-dialog input { margin-bottom: 0.5rem; }
-.contact-dialog textarea { resize: vertical; }
-.contact-dialog .button { justify-self: start; margin-top: 0.5rem; }
-.form-status { color: var(--text); font-size: 0.9375rem; }
-
 @media (min-width: 60em) {
   .project-catalog { grid-template-columns: repeat(6, minmax(0, 1fr)); }
   .project-catalog > .project:not(.featured-project, .project-proposal) { grid-column: span 3; }
